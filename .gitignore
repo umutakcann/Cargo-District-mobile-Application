@@ -1,0 +1,14 @@
+Library/
+Temp/
+Logs/
+obj/
+Builds/
+UserSettings/
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.keystore
+*.jks
+.env*
+Assets/Resources/GDKEditionAutoGen*

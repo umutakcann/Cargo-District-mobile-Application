@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6551205241141618340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7368849356823550006}
+  - component: {fileID: 3621722031889348949}
+  - component: {fileID: 3210383607580294062}
+  m_Layer: 0
+  m_Name: house_2x2_coast_L2_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7368849356823550006
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6551205241141618340}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &3621722031889348949
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6551205241141618340}
+  m_Mesh: {fileID: 4300000, guid: 31b3ba016a6f5c242a2c3e3348612f59, type: 2}
+--- !u!23 &3210383607580294062
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6551205241141618340}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0f9333c66eb478e4a8efb1c6dcdd278f, type: 2}
+  - {fileID: 2100000, guid: d9f4e113ba2ed2a4d8b60687b68a5c91, type: 2}
+  - {fileID: 2100000, guid: 1d437759831fdb94d88192b01e7cbfb3, type: 2}
+  - {fileID: 2100000, guid: 468de729349edb544bffb27c9870349f, type: 2}
+  - {fileID: 2100000, guid: 04f9304306d5c6440988273978c9502c, type: 2}
+  - {fileID: 2100000, guid: 228f5e62d6e64cd40b3d4802fb7e147d, type: 2}
+  - {fileID: 2100000, guid: cc6adc4f7c58896458e00c2300d81211, type: 2}
+  - {fileID: 2100000, guid: 29f37517892fa2147a3d08b7594ea66b, type: 2}
+  - {fileID: 2100000, guid: 28709aa30e3abe04db4597ddcdf5a662, type: 2}
+  - {fileID: 2100000, guid: 9ed49fe749cac1c4f8afe22b90d23685, type: 2}
+  - {fileID: 2100000, guid: 451c528268e656f44a0e70495ed055bd, type: 2}
+  - {fileID: 2100000, guid: c7043d91f64def044bceeceae0a61d90, type: 2}
+  - {fileID: 2100000, guid: 3f96cd25839186c49be2cf2fe9747d8a, type: 2}
+  - {fileID: 2100000, guid: 12aa84161d56e1942a54be7892338500, type: 2}
+  - {fileID: 2100000, guid: 6528135b8b48f654c888e047b6860dc7, type: 2}
+  - {fileID: 2100000, guid: 3767174a02308744ab8f23347f92197c, type: 2}
+  - {fileID: 2100000, guid: 596582006ca32c949955ca939f8051ca, type: 2}
+  - {fileID: 2100000, guid: bf8f20121fab9784aa59ae85de1cfde6, type: 2}
+  - {fileID: 2100000, guid: c854999bbec822240a0c657c2ea558cf, type: 2}
+  - {fileID: 2100000, guid: 65ef6afd87e0baa48b1ffb998a5301c8, type: 2}
+  - {fileID: 2100000, guid: 571883158908dc4468849ddf0a3d7de8, type: 2}
+  - {fileID: 2100000, guid: 851c5f25a103dfd4ea6ca35d1ec33bfb, type: 2}
+  - {fileID: 2100000, guid: f1a22ed31aef9a84e96548eaf7f970fa, type: 2}
+  - {fileID: 2100000, guid: 0f54abbca91532d4fb2f5abdd1492a9c, type: 2}
+  - {fileID: 2100000, guid: f9db2a68811a5694e90dd092413e32a7, type: 2}
+  - {fileID: 2100000, guid: f4820d13f7318d548a08127f389fa4a0, type: 2}
+  - {fileID: 2100000, guid: 21944be2225a28b4d8dd6f976384d867, type: 2}
+  - {fileID: 2100000, guid: 8f28e429db7c45a4da374edae858b081, type: 2}
+  - {fileID: 2100000, guid: 9d20e22356ec45d4089bd4b4eda42fbb, type: 2}
+  - {fileID: 2100000, guid: 38e7719eb7e5f944cb110536ac2fd1c3, type: 2}
+  - {fileID: 2100000, guid: 6477b976732bdbc4fa6df2cddf722ca3, type: 2}
+  - {fileID: 2100000, guid: e405c1dfec25c784eae114b7018faf0a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}

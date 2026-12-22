@@ -1,0 +1,53 @@
+CARGO DISTRICT 3.44.0 - TELEFONA KURULUM
+========================================
+
+ANDROID
+-------
+En az Android 8.0 gerekir (64 bit telefon).
+
+1. APK klasöründeki CargoDistrict.apk dosyasını telefona gönder (kablo, Drive, WhatsApp fark etmez).
+2. Dosyaya dokun. Telefon "bilinmeyen kaynak" diye sorarsa izin ver.
+3. Yükle'ye bas, bitince aç.
+
+Not: Bu sürümün uygulama kimliği değişti. Telefonda eski deneme sürümü varsa
+yenisi onun yanına ayrı bir uygulama olarak kurulur, eski kayıt yenisine geçmez.
+
+
+IPHONE / IPAD
+-------------
+En az iOS 16.0 gerekir. iOS 26.2 şart değildir.
+
+iPhone'a kurmak için bir Mac, Xcode ve bir Apple hesabı gerekir. Xcode
+projesi büyük olduğu için burada yok, Unity'den çıkarılır.
+
+1. Unity'de Cargo District > Mobil > iOS Xcode projesi çıkar de. Builds içindeki
+   iOS_Xcode klasörünü Mac'e kopyala.
+   Xcode "permission denied" hatası verirse Terminal'de bir kez şunu çalıştır:
+   chmod -R +x (buraya iOS_Xcode klasörünü sürükle)
+2. Unity-iPhone.xcodeproj dosyasını Xcode ile aç.
+3. Soldan Unity-iPhone'u seç, "Signing & Capabilities" sekmesine gir,
+   "Automatically manage signing" işaretli olsun, Team kısmında hesabını seç.
+4. Kimlik kullanılıyor derse Bundle Identifier'ı değiştir
+   (örnek: com.seninadin.cargodistrict).
+5. iPhone'u kabloyla bağla, üstteki listeden telefonunu seç, Çalıştır'a bas.
+6. Telefonda Ayarlar > Gizlilik ve Güvenlik > Geliştirici Modu'nu aç
+   (iOS 16 ve sonrası).
+7. "Güvenilmeyen geliştirici" uyarısı çıkarsa Ayarlar > Genel > VPN ve Aygıt
+   Yönetimi'nden hesabına güven.
+
+Ücretsiz Apple hesabıyla kurulan uygulama 7 gün sonra açılmaz, Xcode'dan
+yeniden kurmak gerekir. App Store ve TestFlight için ücretli geliştirici
+hesabı gerekir.
+
+Xcode "iOS 26.2 yüklü değil" gibi bir şey derse bu oyunun değil Xcode'un
+isteğidir: Xcode > Settings > Components kısmından iOS parçasını indir.
+Telefonun iOS sürümünü yükseltmen gerekmez.
+
+
+UNITY'DEN YENİDEN ÇIKARMAK
+--------------------------
+Üst menüde Cargo District > Mobil:
+- Telefon görünümünü dene: telefondaki düzeni bilgisayarda gösterir.
+- Android APK çıkar
+- iOS Xcode projesi çıkar
+Çıktılar projedeki Builds klasörüne gelir.

@@ -1,0 +1,16 @@
+{
+  "name": "CargoDistrict.Game",
+  "rootNamespace": "CargoDistrict.Game",
+  "references": ["CargoDistrict.Sim", "UnityEngine.UI", "Unity.InputSystem"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Newtonsoft.Json.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    { "name": "com.unity.inputsystem", "expression": "1.0.0", "define": "CD_INPUTSYSTEM" }
+  ],
+  "noEngineReferences": false
+}

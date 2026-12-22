@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1716192506063531318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2375958344821342387}
+  - component: {fileID: 2802244487204038772}
+  - component: {fileID: 5281280806211864427}
+  m_Layer: 0
+  m_Name: market_2x2_garden_s0_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2375958344821342387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716192506063531318}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &2802244487204038772
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716192506063531318}
+  m_Mesh: {fileID: 4300000, guid: 2d74ad94fdbabfd46a25c340ff6fb443, type: 2}
+--- !u!23 &5281280806211864427
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716192506063531318}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0488e03b124415742b7165f380fdb815, type: 2}
+  - {fileID: 2100000, guid: 6f98bff3a10c60d4281dcf8a29f629ee, type: 2}
+  - {fileID: 2100000, guid: 08296f230f1b55c4db80b7e2ba82045d, type: 2}
+  - {fileID: 2100000, guid: 149c900a81f5a5547993d3481bf7fc5e, type: 2}
+  - {fileID: 2100000, guid: daf3b92b2dc2ae647af71d17ae8be3e3, type: 2}
+  - {fileID: 2100000, guid: 7791549c2a4ae124dbe6c84556dcab65, type: 2}
+  - {fileID: 2100000, guid: e9743b149411e554191f6826926329f2, type: 2}
+  - {fileID: 2100000, guid: 3d8e616e445d15d4893a144bafa98763, type: 2}
+  - {fileID: 2100000, guid: a4908dd7e61d83a4ba2491f4b4dc2fbc, type: 2}
+  - {fileID: 2100000, guid: 41684799307ca3c4e966f6cb27b4c6a6, type: 2}
+  - {fileID: 2100000, guid: 32ba93335dc619548af28f435e847cc2, type: 2}
+  - {fileID: 2100000, guid: 79ec32e64d766f84eae936c285c2bea2, type: 2}
+  - {fileID: 2100000, guid: 7a839ca1cb9bec444a07fd47dfbadbfd, type: 2}
+  - {fileID: 2100000, guid: 89bf06f40f9445e45a6a4b9b7761a408, type: 2}
+  - {fileID: 2100000, guid: d340e839944ade54099f939efbe137e4, type: 2}
+  - {fileID: 2100000, guid: 82adfc6aa7b03574b81b3e38db1dd0f0, type: 2}
+  - {fileID: 2100000, guid: 6f189b81cf9a71a4ca4d3df6969a56f3, type: 2}
+  - {fileID: 2100000, guid: 7c8bdc94e2050b4489d143ce8b4c2b35, type: 2}
+  - {fileID: 2100000, guid: 571883158908dc4468849ddf0a3d7de8, type: 2}
+  - {fileID: 2100000, guid: 851c5f25a103dfd4ea6ca35d1ec33bfb, type: 2}
+  - {fileID: 2100000, guid: f1a22ed31aef9a84e96548eaf7f970fa, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}

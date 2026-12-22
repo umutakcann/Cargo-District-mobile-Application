@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7595300869944441299
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8674072483089349616}
+  - component: {fileID: 25090974742731682}
+  - component: {fileID: 4032853621132932725}
+  m_Layer: 0
+  m_Name: arac_truck
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8674072483089349616
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7595300869944441299}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &25090974742731682
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7595300869944441299}
+  m_Mesh: {fileID: 4300000, guid: 7058ee06099c3434c8fd4480f12579a0, type: 2}
+--- !u!23 &4032853621132932725
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7595300869944441299}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7006bb744059f834bae1ff7abe21a1df, type: 2}
+  - {fileID: 2100000, guid: ec27c017f9b94a546bd52b82f316ca39, type: 2}
+  - {fileID: 2100000, guid: 3d20e2c1a0bc7b048abf0ee23f7f26d6, type: 2}
+  - {fileID: 2100000, guid: 6ea51dbeed7610c4abe96d603e68c066, type: 2}
+  - {fileID: 2100000, guid: 6a2470159cca5dd41b7f344516ea2dcf, type: 2}
+  - {fileID: 2100000, guid: 9152bd2dccd52bf48a5539265623a4a2, type: 2}
+  - {fileID: 2100000, guid: 6eb6a629aa871884cba8e4d3518ebc83, type: 2}
+  - {fileID: 2100000, guid: 000ecd4f0718ac5429b6f9eebe6749c6, type: 2}
+  - {fileID: 2100000, guid: 24d452412ab88af4cb2492e69da31397, type: 2}
+  - {fileID: 2100000, guid: d64782a5aea3f2e4fa3bf458ed6130b0, type: 2}
+  - {fileID: 2100000, guid: b6c2be088d515194c974883d920c1c65, type: 2}
+  - {fileID: 2100000, guid: 0344bbceb700d7249abcb6234600fbc8, type: 2}
+  - {fileID: 2100000, guid: 5832692e2d9155e49801627eb92aa059, type: 2}
+  - {fileID: 2100000, guid: 24d65770d0b233e46a6f86ce3eca0ff2, type: 2}
+  - {fileID: 2100000, guid: 2761004c9c4f3cc4bbd3bf295f04b04b, type: 2}
+  - {fileID: 2100000, guid: 35facd91c649d034fa62e19a311c6e40, type: 2}
+  - {fileID: 2100000, guid: 1d17c2e94f1628147a58468dc5d3e7a5, type: 2}
+  - {fileID: 2100000, guid: a60cd2de68a4b9147bd2a8e984d2e30f, type: 2}
+  - {fileID: 2100000, guid: 370c17a4531edbb4d893828af77a7fa2, type: 2}
+  - {fileID: 2100000, guid: b120125fe15011d4a8423513dc28204e, type: 2}
+  - {fileID: 2100000, guid: 03dcb21e6c8f1064bb1a0d02d2b16e99, type: 2}
+  - {fileID: 2100000, guid: a095e619ccc34a249bc8d7b3cbc258b8, type: 2}
+  - {fileID: 2100000, guid: eaa38168527b38a46b557865e80d169c, type: 2}
+  - {fileID: 2100000, guid: d81be8175b995324fb668d1201f7d08c, type: 2}
+  - {fileID: 2100000, guid: 8a1de1f8577ad854ab9f9bdfdfa46481, type: 2}
+  - {fileID: 2100000, guid: 75afc57db06251a4c93d58a15e19f76f, type: 2}
+  - {fileID: 2100000, guid: 2e6e927e1af1ac242affb54c88d2c116, type: 2}
+  - {fileID: 2100000, guid: 4b8a1d979bba45a4695456f8ad06531a, type: 2}
+  - {fileID: 2100000, guid: 6f17e1d0f5d3ce54f875c755da4964a2, type: 2}
+  - {fileID: 2100000, guid: 2052fb6057c6f0c41863e99e8d300d9e, type: 2}
+  - {fileID: 2100000, guid: 078d8fced139be54cb0ddaba02791dac, type: 2}
+  - {fileID: 2100000, guid: ab49bb83526910c40bd15187c5f2c4c8, type: 2}
+  - {fileID: 2100000, guid: f883791b1ebf85b46b296976ca00ee8b, type: 2}
+  - {fileID: 2100000, guid: 81c502692e4bcc24194415e6987670e9, type: 2}
+  - {fileID: 2100000, guid: 3aed19fad4656ca40951b7deaeb2d0aa, type: 2}
+  - {fileID: 2100000, guid: c6d17709af9fc4c408fd4007b131fb7f, type: 2}
+  - {fileID: 2100000, guid: 37b191a810caa5a41a0626e3d16aa5e4, type: 2}
+  - {fileID: 2100000, guid: b5159395a839c1a44a6a84bccbf58cff, type: 2}
+  - {fileID: 2100000, guid: 9e74f8e3fa06fef49b6e2b4809569c7f, type: 2}
+  - {fileID: 2100000, guid: 00f5215c9ecae8d4badfb210c3115336, type: 2}
+  - {fileID: 2100000, guid: f067a694e471d5a41ae430765bced070, type: 2}
+  - {fileID: 2100000, guid: efcc9444cc721c842a3d5d9cecb4d207, type: 2}
+  - {fileID: 2100000, guid: 950b836b1058fd147aedfb6964bd0dbe, type: 2}
+  - {fileID: 2100000, guid: fca87d97bc90e264cb4121d8de2c643f, type: 2}
+  - {fileID: 2100000, guid: 4e062917c27f0374ba7922f237959837, type: 2}
+  - {fileID: 2100000, guid: 32551166da4dda943aea817104efb98b, type: 2}
+  - {fileID: 2100000, guid: 3022498bd89ac4e49bd7d867f20c8dd1, type: 2}
+  - {fileID: 2100000, guid: 88e43f8f35fc47b4797ce44d5b357f6a, type: 2}
+  - {fileID: 2100000, guid: 531d91d38f36b1d49a1062c81502c45e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}

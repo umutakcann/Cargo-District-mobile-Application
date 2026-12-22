@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 596485908d7cb764aa56cf754e8a5594, type: 3}
+  m_Name: WorldTheme
+  m_EditorClassIdentifier: CargoDistrict.Game::CargoDistrict.Game.WorldTheme
+  Grass: {r: 0.49019608, g: 0.69803923, b: 0.29803923, a: 1}
+  Water: {r: 0.24705882, g: 0.56078434, b: 0.72156864, a: 1}
+  Sea: {r: 0.18431373, g: 0.49803922, b: 0.65882355, a: 1}
+  Asphalt: {r: 0.23921569, g: 0.25882354, b: 0.2784314, a: 1}
+  Highway: {r: 0.14117648, g: 0.15686275, b: 0.17254902, a: 1}
+  Curb: {r: 0.76862746, g: 0.75686276, b: 0.70980394, a: 1}
+  RoadLine: {r: 0.9137255, g: 0.89411765, b: 0.8117647, a: 1}
+  RoadLineYellow: {r: 0.8862745, g: 0.7019608, b: 0.22745098, a: 1}
+  Sidewalk: {r: 0.8509804, g: 0.8392157, b: 0.8, a: 1}
+  TrafficLight: {fileID: 4257709982614859553, guid: 66655c85b65f01f45aceadea8de7602e, type: 3}
+  StopSign: {fileID: 2110454275073596762, guid: 64b96715b95c51f4593adacd49d5a022, type: 3}
+  Buildings:
+  - Kind: farm
+    Body: {r: 0.78431374, g: 0.33333334, b: 0.23921569, a: 1}
+    Roof: {r: 0.56078434, g: 0.22745098, b: 0.16470589, a: 1}
+    Height: 0.9
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: processor
+    Body: {r: 0.89411765, g: 0.8392157, b: 0.72156864, a: 1}
+    Roof: {r: 0.36862746, g: 0.54901963, b: 0.5019608, a: 1}
+    Height: 1.2
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: factory
+    Body: {r: 0.6039216, g: 0.6392157, b: 0.67058825, a: 1}
+    Roof: {r: 0.3372549, g: 0.3882353, b: 0.43137255, a: 1}
+    Height: 1.6
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: market
+    Body: {r: 0.9490196, g: 0.8862745, b: 0.76862746, a: 1}
+    Roof: {r: 0.8156863, g: 0.38039216, b: 0.24705882, a: 1}
+    Height: 0.8
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: mall
+    Body: {r: 0.9098039, g: 0.89411765, b: 0.8627451, a: 1}
+    Roof: {r: 0.30980393, g: 0.56078434, b: 0.8392157, a: 1}
+    Height: 1.4
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: hotel
+    Body: {r: 0.9411765, g: 0.91764706, b: 0.84705883, a: 1}
+    Roof: {r: 0.18039216, g: 0.49019608, b: 0.41960785, a: 1}
+    Height: 2.2
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: depot
+    Body: {r: 0.18039216, g: 0.49019608, b: 0.41960785, a: 1}
+    Roof: {r: 0.12156863, g: 0.3529412, b: 0.3019608, a: 1}
+    Height: 1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: materials
+    Body: {r: 0.7254902, g: 0.63529414, b: 0.47843137, a: 1}
+    Roof: {r: 0.43137255, g: 0.46666667, b: 0.49019608, a: 1}
+    Height: 1.1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: house
+    Body: {r: 0.9529412, g: 0.90588236, b: 0.8156863, a: 1}
+    Roof: {r: 0.7058824, g: 0.33333334, b: 0.23137255, a: 1}
+    Height: 0.9
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: site
+    Body: {r: 0.7882353, g: 0.7058824, b: 0.5411765, a: 1}
+    Roof: {r: 0.8862745, g: 0.7019608, b: 0.22745098, a: 1}
+    Height: 0.15
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: bridge
+    Body: {r: 0.6039216, g: 0.59607846, b: 0.5647059, a: 1}
+    Roof: {r: 0.43137255, g: 0.46666667, b: 0.49019608, a: 1}
+    Height: 0.3
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: park
+    Body: {r: 0.42352942, g: 0.68235296, b: 0.2784314, a: 1}
+    Roof: {r: 0.30980393, g: 0.5411765, b: 0.20784314, a: 1}
+    Height: 0.05
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: school
+    Body: {r: 0.9137255, g: 0.76862746, b: 0.41568628, a: 1}
+    Roof: {r: 0.56078434, g: 0.2901961, b: 0.22745098, a: 1}
+    Height: 1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: clinic
+    Body: {r: 0.96862745, g: 0.96862745, b: 0.9490196, a: 1}
+    Roof: {r: 0.8392157, g: 0.27058825, b: 0.27058825, a: 1}
+    Height: 1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: fire
+    Body: {r: 0.8392157, g: 0.27058825, b: 0.27058825, a: 1}
+    Roof: {r: 0.43529412, g: 0.16470589, b: 0.16470589, a: 1}
+    Height: 1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: police
+    Body: {r: 0.30980393, g: 0.43529412, b: 0.56078434, a: 1}
+    Roof: {r: 0.16470589, g: 0.24705882, b: 0.33333334, a: 1}
+    Height: 1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: fun
+    Body: {r: 0.72156864, g: 0.41568628, b: 0.8392157, a: 1}
+    Roof: {r: 0.41568628, g: 0.24705882, b: 0.56078434, a: 1}
+    Height: 1.1
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Kind: plaza
+    Body: {r: 0.8509804, g: 0.827451, b: 0.76862746, a: 1}
+    Roof: {r: 0.7294118, g: 0.7058824, b: 0.6431373, a: 1}
+    Height: 0.05
+    Prefab: {fileID: 0}
+    PrefabOffset: {x: 0, y: 0, z: 0}
+    PrefabYaw: 0
+    PrefabScale: 1
+  Vehicles:
+  - Type: van
+    Body: {r: 0.9490196, g: 0.9490196, b: 0.93333334, a: 1}
+    Prefab: {fileID: 1726629397716449245, guid: ec7aaf43ad1e5164a8b7d4faf5ca26ed, type: 3}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Type: medium
+    Body: {r: 0.28235295, g: 0.627451, b: 0.84705883, a: 1}
+    Prefab: {fileID: 4603861253404886349, guid: f4b46c45b3c9ce5419fa07c18ffc0ac6, type: 3}
+    PrefabYaw: 0
+    PrefabScale: 1
+  - Type: truck
+    Body: {r: 0.8784314, g: 0.63529414, b: 0.22745098, a: 1}
+    Prefab: {fileID: 7595300869944441299, guid: 7b981c367c54dbe448802e762674234b, type: 3}
+    PrefabYaw: 0
+    PrefabScale: 1
